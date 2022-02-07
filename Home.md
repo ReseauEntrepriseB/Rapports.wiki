@@ -12,13 +12,6 @@
 * [Solutions alternative]()
 * [Outil]()
 
-# Client
-
-* [Présentation du client]()
-* [Utilisateurs cibles]()
-* [Réunions client]()
-* [Notes réunions client]()
-
 # Backlog
 
 * [Users Stories]()
@@ -26,10 +19,6 @@
 * [Users Stories personnelles]()
 * [Tâches techniques]()
 * [API]()
-
-# Intégration
-
-* [Aspect intégration]()
 
 # Sprints
 
