@@ -23,7 +23,7 @@
 
 * [Lundi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Lundi)
 * [Mardi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Mardi)
-* [Mecredi]()
+* [Mecredi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Mercredi)
 * [Jeudi]()
 * [Vendredi]()
 
