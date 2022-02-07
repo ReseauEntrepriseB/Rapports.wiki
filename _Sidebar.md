@@ -24,7 +24,7 @@
 * [Lundi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Lundi)
 * [Mardi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Mardi)
 * [Mecredi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Mercredi)
-* [Jeudi]()
+* [Jeudi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Jeudi)
 * [Vendredi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Vendredi)
 
 # Organisations et groupes
