@@ -33,11 +33,11 @@
 
 # Sprints
 
-* [Sprint 1]()
-* [Sprint 2]()
-* [Sprint 3]()
-* [Sprint 4]()
-* [Sprint 5]()
+* [Lundi]()
+* [Mardi]()
+* [Mecredi]()
+* [Jeudi]()
+* [Vendredi]()
 
 # Organisations et groupes
 
@@ -69,22 +69,9 @@
 
 * [Sécurisation]()
 
-# Liens avec les autres cours
-
-* [Devops]()
-* [RSE]()
-
-# GDPR
-
-* [GDPR]()
-
 # Installation
 
 * [Manuel d'installation]()
-
-# Résumés personnels
-
-* [Louis]()
 
 # Ressources
 
