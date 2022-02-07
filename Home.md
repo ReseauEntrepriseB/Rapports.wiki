@@ -8,7 +8,6 @@
 
 * [Présentation du projet]()
 * [Maquettes]()
-* [Contraintes techniques]()
 * [Solutions alternative]()
 * [Outil]()
 
