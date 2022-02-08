@@ -54,7 +54,7 @@
 
 # Sécurité
 
-* [Sécurisation]()
+* [Sécurisation Serveur](https://github.com/ReseauEntrepriseB/Securite-Serveur)
 
 # Installation
 
