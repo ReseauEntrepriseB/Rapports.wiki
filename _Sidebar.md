@@ -55,6 +55,7 @@
 # Sécurité
 
 * [Sécurisation Serveur](https://github.com/ReseauEntrepriseB/Rapports/wiki/S%C3%A9curit%C3%A9-Serveur)
+* [Sécurisation Pare-Feu](https://github.com/ReseauEntrepriseB/Rapports/wiki/Securite-FireWall)
 
 # Installation
 
