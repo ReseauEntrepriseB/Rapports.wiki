@@ -56,6 +56,11 @@ _Sources :_
 
 ## Mise en place sur le Pare-feu :
 
+### Vérifier si le pare-feu est à jours
+
+Toujour garder les pare-feux à jours , dans System/Update/System Update  vérifier si la version du système est la dernière.
+
+
 ### Accès administrateur restreint
 
 Comme tout autre logiciel, Pfsense est livré avec un accès administrateur. Cela donne un contrôle complet sur la configuration, les règles, etc. de Pfsense. Ainsi, un compromis d'accès administrateur peut être fatal.
@@ -78,7 +83,6 @@ Pour se connecter à l'interfacce d'admministration , nous devons nous connecter
 Nous avons tous changer les mots de passes de bases comme les comptes, actuellement nous avons nos propres utilisateurs et mot de passes sur le pare-feu.
 
 
-Pfsens fournis 
 
 ###  Utilisation d’un autre port pour l’interface d’administration
 
@@ -96,6 +100,10 @@ Pour augmenter le niveau de sécurité, il est préconisé d’activer la superv
     - Espace disque disponible
     - Utilisation des interfaces
     - Possibilité de superviser l’état du hardware
+
+### Connexion SSH à la console 
+
+Si j'ai un problème avec mon interface d'administration je dois avoir un moyen de gérer cela en console pour ce faire une connexion SSh est obligation et l'accès à la console est protégé par un mot de passe.
 
 
 
