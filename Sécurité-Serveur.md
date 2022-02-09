@@ -33,7 +33,7 @@ Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaq
 
 **Solutions :**
 
-_1. Vérifier quelle sont les ports ouverts de notre VPS (netstat -taupe |grep LISTEN)_ <br>
+_1. Vérifier quelle sont les ports ouverts de notre Serveur (netstat -taupe |grep LISTEN)_ <br>
 _2. N'utiliser que les ports nécessaires aux services_
 _3. Sureveiller des ports spécifique avec des outils comme fail2ban_
 
@@ -73,7 +73,7 @@ A faire
 
 ### Authentification par clé
 
-Nous utilisons tous une passphrase avec clé SSH afin de nous connecter au VPS. Voici les détails afin de créer une clé SSH :
+Nous utilisons tous une passphrase avec clé SSH afin de nous connecter au Serveur. Voici les détails afin de créer une clé SSH :
 
 _ Windows_
 
